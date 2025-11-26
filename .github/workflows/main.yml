@@ -9,3 +9,8 @@ jobs:
     steps:
       - name: print a welcome message
         run: echo "Welcome to momo repo"
+      - name: checkout repo 
+        uses: actions/checkout@v6.0.0
+      - name: list repo files
+        run: ls -la
+
